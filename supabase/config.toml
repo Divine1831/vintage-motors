@@ -1,0 +1,6 @@
+# Minimal Supabase CLI config for Vintage Luxury Motors
+project_id = "vintage-luxury-motors"
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
