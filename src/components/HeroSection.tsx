@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React from "react";
 import Link from "next/link";
 import { useShowroom } from "@/context/ShowroomContext";
 import { CarImage } from "./CarImage";
