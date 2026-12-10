@@ -1,5 +1,5 @@
-
 /** Shared vehicle summary contract used by both server and client code. */
+
 export interface CarSummary {
   id: number;
   slug: string;
@@ -24,7 +24,10 @@ export interface CarSummary {
 export interface VehicleDetail extends CarSummary {
   description: string;
   features: string[];
-  cabinImages: { label: string; url: string }[];
+  cabinImages: {
+    label: string;
+    url: string;
+  }[];
   vin: string;
   seats: number;
   driveType: string;
