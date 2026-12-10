@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-ivory: #F0EFEA;
+    --brand-cream: #F7F6F2;
+    --brand-white: #FFFFFF;
+    --brand-charcoal: #111111;
+    --brand-graphite: #202020;
+    --brand-gold: #B39463;
+    --brand-gold-hover: #A08252;
+    --brand-muted: #777777;
+    --brand-border: #E1DED7;
+  }
+
+  body {
+    background-color: var(--brand-cream);
+    color: var(--brand-charcoal);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Luxury Dealership Custom Classes */
+.bg-warm-ivory { background-color: #F0EFEA; }
+.bg-soft-cream { background-color: #F7F6F2; }
+.bg-deep-charcoal { background-color: #111111; }
+.bg-dark-graphite { background-color: #202020; }
+.bg-champagne-gold { background-color: #B39463; }
+.bg-soft-border { background-color: #E1DED7; }
+
+.text-deep-charcoal { color: #111111; }
+.text-dark-graphite { color: #202020; }
+.text-champagne-gold { color: #B39463; }
+.text-muted-grey { color: #777777; }
+
+.border-soft { border-color: #E1DED7; }
+.border-gold { border-color: #B39463; }
+
+/* Subtle luxury card shadow */
+.shadow-luxury {
+  box-shadow: 0 10px 30px -10px rgba(17, 17, 17, 0.05), 0 4px 12px -2px rgba(17, 17, 17, 0.03);
+}
+
+.shadow-luxury-hover {
+  box-shadow: 0 20px 40px -15px rgba(17, 17, 17, 0.08), 0 8px 20px -4px rgba(17, 17, 17, 0.04);
+}
+
+/* Custom scrollbar for horizontal thumbnail trays */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
