@@ -1,0 +1,14 @@
+VINTAGE LUXURY MOTORS — ADMIN LOGIN SETUP
+
+The admin login uses Supabase Auth. There is no built-in/default password in this source code.
+
+1. In Supabase Dashboard, open Authentication → Users.
+2. Create an administrator user using the email address that is listed in Vercel's ADMIN_EMAILS environment variable.
+3. Set that user's password in Supabase Auth. The website does not store or hard-code the password.
+4. In Vercel, confirm these environment variable NAMES exist: NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY, SUPABASE_SECRET_KEY, ADMIN_EMAILS. Keep all values private.
+5. Redeploy after changing environment variables.
+6. Open /admin/login and sign in using that Supabase Auth email and password.
+
+SECURITY NOTE: The requested password "vintage" is very easy to guess and is not safe for a public dealership admin account. Use a unique password of at least 16 characters instead. Do not put passwords or Supabase secret keys in source code, GitHub, or this ZIP.
+
+The source code cannot create or change a Supabase Auth user's password. That must be done in the Supabase Dashboard.
