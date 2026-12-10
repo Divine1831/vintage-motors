@@ -1,3 +1,4 @@
+
 /** Shared vehicle summary contract used by both server and client code. */
 export interface CarSummary {
   id: number;
@@ -41,5 +42,6 @@ export interface VehicleFilters {
   featured?: boolean;
   newArrivals?: boolean;
   sort?: string | null;
-  limit?: number;\n  includeUnpublished?: boolean;
+  limit?: number;
+  includeUnpublished?: boolean;
 }
